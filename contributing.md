@@ -5,7 +5,7 @@
 Download the **Destiny 2** pack: a spoofer for BattlEye bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/4EdON1pur6fgEL58i"><img src="button.svg" alt="Start setup New" height="46"></a>
+  <a href="https://share.google/gm4EG6hik2hoa6W86"><img src="button.svg" alt="Start setup New" height="46"></a>
 </p>
 
 ## 🧩 The All-In-One Build
